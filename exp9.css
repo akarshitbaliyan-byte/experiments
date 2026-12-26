@@ -24,7 +24,7 @@ body {
         }
         .product-image {
             height: 150px;
-            background-color: white;
+            background-color: blue;
             display: flex;
             justify-content: center;
             align-items: center;
